@@ -1,0 +1,41 @@
+---
+const useCases = [
+  {
+    problem: 'Procesos manuales que consumen tiempo y generan errores operativos.',
+    solution: 'Implementamos un sistema interno que automatizo tareas clave y centralizo la informacion.',
+    result: 'Reduccion del 40% en tiempos administrativos y mayor control de indicadores.',
+  },
+  {
+    problem: 'Fallas recurrentes en equipos y soporte lento en horarios criticos.',
+    solution: 'Activamos plan de soporte preventivo con monitoreo y protocolos de atencion prioritaria.',
+    result: 'Menos interrupciones y continuidad operativa durante todo el mes.',
+  },
+  {
+    problem: 'Baja presencia digital y poca captacion de clientes desde la web.',
+    solution: 'Redisenamos su pagina con enfoque comercial, performance y estructura SEO.',
+    result: 'Incremento sostenido de contactos calificados y mejor conversion.',
+  },
+];
+---
+
+<section id="casos" class="px-6 py-16 sm:py-20">
+  <div class="mx-auto w-full max-w-7xl">
+    <h2 class="text-3xl font-bold text-white sm:text-4xl">Casos de uso reales</h2>
+    <p class="mt-4 max-w-2xl text-slate-300">
+      Convertimos problemas operativos en soluciones concretas con impacto medible.
+    </p>
+
+    <div class="mt-10 grid gap-6 lg:grid-cols-3">
+      {useCases.map((item) => (
+        <article class="rounded-2xl border border-slate-700/70 bg-slate-900/65 p-6 shadow-lg shadow-slate-950/30">
+          <h3 class="text-sm font-semibold uppercase tracking-wide text-cyan-300">Problema</h3>
+          <p class="mt-2 text-sm text-slate-200">{item.problem}</p>
+          <h3 class="mt-5 text-sm font-semibold uppercase tracking-wide text-emerald-300">Solucion</h3>
+          <p class="mt-2 text-sm text-slate-200">{item.solution}</p>
+          <h3 class="mt-5 text-sm font-semibold uppercase tracking-wide text-sky-300">Resultado</h3>
+          <p class="mt-2 text-sm text-slate-200">{item.result}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
