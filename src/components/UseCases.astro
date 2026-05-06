@@ -20,20 +20,20 @@ const useCases = [
 
 <section id="casos" class="px-6 py-16 sm:py-20">
   <div class="mx-auto w-full max-w-7xl">
-    <h2 class="text-3xl font-bold text-white sm:text-4xl">Casos de uso reales</h2>
-    <p class="mt-4 max-w-2xl text-slate-300">
+    <h2 class="text-3xl font-bold text-[#091E26] sm:text-4xl">Casos de uso reales</h2>
+    <p class="mt-4 max-w-2xl text-[#091E26]/60">
       Convertimos problemas operativos en soluciones concretas con impacto medible.
     </p>
 
     <div class="mt-10 grid gap-6 lg:grid-cols-3">
       {useCases.map((item) => (
-        <article class="rounded-2xl border border-slate-700/70 bg-slate-900/65 p-6 shadow-lg shadow-slate-950/30">
-          <h3 class="text-sm font-semibold uppercase tracking-wide text-cyan-300">Problema</h3>
-          <p class="mt-2 text-sm text-slate-200">{item.problem}</p>
-          <h3 class="mt-5 text-sm font-semibold uppercase tracking-wide text-emerald-300">Solucion</h3>
-          <p class="mt-2 text-sm text-slate-200">{item.solution}</p>
-          <h3 class="mt-5 text-sm font-semibold uppercase tracking-wide text-sky-300">Resultado</h3>
-          <p class="mt-2 text-sm text-slate-200">{item.result}</p>
+        <article class="rounded-2xl border border-[#ADD9C5]/40 bg-white p-6 shadow-sm">
+          <h3 class="text-sm font-semibold uppercase tracking-wide text-[#091E26]/45">Problema</h3>
+          <p class="mt-2 text-sm text-[#091E26]/65">{item.problem}</p>
+          <h3 class="mt-5 text-sm font-semibold uppercase tracking-wide text-[#038C65]">Solucion</h3>
+          <p class="mt-2 text-sm text-[#091E26]/65">{item.solution}</p>
+          <h3 class="mt-5 text-sm font-semibold uppercase tracking-wide text-[#091E26]">Resultado</h3>
+          <p class="mt-2 text-sm text-[#091E26]/65">{item.result}</p>
         </article>
       ))}
     </div>
