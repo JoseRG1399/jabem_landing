@@ -1,0 +1,37 @@
+---
+const testimonials = [
+  {
+    name: 'Laura Mendez',
+    role: 'Gerente Administrativa, Innova Retail',
+    quote:
+      'jabem entendio nuestras prioridades desde el dia uno. Hoy operamos mas rapido y con menos incidencias tecnicas.',
+  },
+  {
+    name: 'Carlos Rivas',
+    role: 'Director General, Grupo Avanza',
+    quote:
+      'Resolvieron un proyecto integral de web y soporte sin fricciones. La comunicacion fue clara en cada etapa.',
+  },
+  {
+    name: 'Andrea Pardo',
+    role: 'Coordinadora de Operaciones, Nexo Logistics',
+    quote:
+      'La implementacion de CCTV y mantenimiento preventivo mejoro seguridad y continuidad operativa de inmediato.',
+  },
+];
+---
+
+<section id="testimonios" class="px-6 py-16 sm:py-20">
+  <div class="mx-auto w-full max-w-7xl">
+    <h2 class="text-3xl font-bold text-[#091E26] sm:text-4xl">Lo que dicen nuestros clientes</h2>
+    <div class="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+      {testimonials.map((item) => (
+        <article class="rounded-2xl border border-[#ADD9C5]/40 bg-white p-6 shadow-sm">
+          <p class="text-sm leading-relaxed text-[#091E26]/65">"{item.quote}"</p>
+          <p class="mt-5 text-base font-semibold text-[#091E26]">{item.name}</p>
+          <p class="text-sm text-[#091E26]/45">{item.role}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
